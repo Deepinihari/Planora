@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Planora | Digital Products</title>
+
+
+<!-- Google Fonts -->
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+
+<!-- Font Awesome Icons -->
+
+<link rel="stylesheet" 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- Navbar -->
+
+<header>
+
+<nav class="navbar">
+
+
+<div class="logo">
+    <i class="fa-solid fa-layer-group"></i>
+Planora
+</div>
+
+
+
+<div class="menu-icon" onclick="toggleMenu()">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+
+
+<div class="nav-links" id="navLinks">
+
+
+<a href="index.html">
+Home
+</a>
+
+
+<a href="#products">
+Products
+</a>
+
+
+<a href="pages/login.html">
+Login
+</a>
+
+
+<a href="pages/register.html">
+Register
+</a>
+
+
+<a href="pages/cart.html">
+🛒
+</a>
+
+
+</div>
+
+
+</nav>
+
+</header>
+
+
+
+<!-- Hero Section -->
+
+
+<section class="hero" id="home">
+
+
+<div class="hero-content">
+
+
+<h1>
+Design Your Life
+With Beautiful Digital Planners
+</h1>
+
+
+<p>
+
+Premium planners, templates and productivity tools
+to organize your goals and daily life.
+
+</p>
+
+
+<div class="buttons">
+
+<a href="#products" class="btn">Shop Now</a>
+
+<a href="#products" class="btn secondary">View Collection</a>
+
+
+</div>
+
+
+</div>
+
+
+
+<div class="hero-image">
+
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+alt="Digital Planner">
+
+
+</div>
+
+
+
+</section>
+
+<!-- Products Section -->
+
+<section class="products" id="products">
+
+<h2>Our Best Selling Products</h2>
+
+<p class="section-text">
+Beautiful digital templates designed to improve your productivity.
+</p>
+
+
+<div class="product-container">
+
+
+<div class="product-card">
+
+
+<span class="badge">
+Popular
+</span>
+
+<img src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=600"
+alt="Planner">
+
+
+<h3>
+<a href="pages/product.html">
+Daily Productivity Planner
+</a>
+</h3>
+
+
+<div class="rating">
+⭐⭐⭐⭐⭐
+</div>
+
+
+<p>
+Plan your day, track habits and achieve your goals.
+</p>
+
+
+<h4>₹299</h4>
+
+
+<button 
+class="buy-btn"
+onclick="addToCart('Daily Productivity Planner',299)">
+Buy Now
+</button>
+
+</div>
+
+
+
+
+<div class="product-card">
+
+
+<img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?w=600"
+alt="Budget Planner">
+
+<h3>
+<a href="pages/product.html">
+Money Management Planner
+</a>
+</h3>
+
+<div class="rating">
+⭐⭐⭐⭐⭐
+</div>
+
+
+<p>
+Track expenses, savings and financial goals easily.
+</p>
+
+
+<h4>₹399</h4>
+
+
+
+<button 
+class="buy-btn"
+onclick="addToCart('Money Management Planner',399)">
+Buy Now
+</button>
+
+</div>
+
+
+
+
+
+<div class="product-card">
+
+
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600"
+alt="Fitness Planner">
+
+<h3>
+<a href="pages/product.html">
+Fitness Planner
+</a>
+</h3>
+
+<div class="rating">
+⭐⭐⭐⭐⭐
+</div>
+
+
+<p>
+Manage workouts, meals and health routines.
+</p>
+
+
+<h4>₹249</h4>
+
+
+
+<button 
+class="buy-btn"
+onclick="addToCart('Fitness Planner',249)">
+Buy Now
+</button>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+<!-- Features Section -->
+
+<section class="features" id="features">
+
+
+<h2>
+Why Choose Planora?
+</h2>
+
+
+<p class="section-text">
+Everything you need to stay organized and productive.
+</p>
+
+
+
+<div class="feature-container">
+
+
+
+<div class="feature-card">
+
+<i class="fa-solid fa-bolt"></i>
+
+<h3>
+Instant Download
+</h3>
+
+<p>
+Get your digital products immediately after purchase and start using them instantly.
+</p>
+
+</div>
+
+
+
+
+
+<div class="feature-card">
+
+<i class="fa-solid fa-pen-to-square"></i>
+
+<h3>
+Editable Templates
+</h3>
+
+<p>
+Customize colors, layouts and content according to your personal style.
+</p>
+
+</div>
+
+
+
+
+
+<div class="feature-card">
+
+<i class="fa-solid fa-infinity"></i>
+
+<h3>
+Lifetime Access
+</h3>
+
+<p>
+Access your purchased templates anytime with unlimited future use.
+</p>
+
+</div>
+
+
+
+
+
+<div class="feature-card">
+
+<i class="fa-solid fa-mobile-screen"></i>
+
+<h3>
+Mobile Friendly
+</h3>
+
+<p>
+Use your planners on phones, tablets, laptops and digital devices.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+<!-- Testimonials Section -->
+
+
+<section class="testimonials">
+
+
+<h2>
+What Our Customers Say
+</h2>
+
+
+<p class="section-text">
+Thousands of creators love using Planora templates.
+</p>
+
+
+
+<div class="testimonial-container">
+
+
+
+<div class="testimonial-card">
+
+
+<img src="https://randomuser.me/api/portraits/women/44.jpg"
+alt="Customer">
+
+
+<h3>
+Sophia Williams
+</h3>
+
+
+<div class="stars">
+⭐⭐⭐⭐⭐
+</div>
+
+
+<p>
+"Planora planners helped me organize my work and personal goals. The designs are beautiful and easy to use!"
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="testimonial-card">
+
+
+<img src="https://randomuser.me/api/portraits/men/46.jpg"
+alt="Customer">
+
+
+<h3>
+Daniel Carter
+</h3>
+
+
+<div class="stars">
+⭐⭐⭐⭐⭐
+</div>
+
+
+<p>
+"These templates saved me hours of planning. The quality is amazing and very professional."
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="testimonial-card">
+
+
+<img src="https://randomuser.me/api/portraits/women/68.jpg"
+alt="Customer">
+
+
+<h3>
+Emily Johnson
+</h3>
+
+
+<div class="stars">
+⭐⭐⭐⭐⭐
+</div>
+
+
+<p>
+"I love how customizable these planners are. Perfect for students and professionals."
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+<!-- Pricing Section -->
+
+<section class="pricing">
+
+
+<h2>
+Choose Your Plan
+</h2>
+
+
+<p class="section-text">
+Start organizing your life with the perfect planner bundle.
+</p>
+
+
+
+<div class="pricing-container">
+
+
+
+<!-- Starter Plan -->
+
+<div class="price-card">
+
+
+<h3>
+Starter
+</h3>
+
+
+<h4>
+₹199
+</h4>
+
+
+<ul>
+
+<li>✔ 5 Digital Templates</li>
+
+<li>✔ PDF Format</li>
+
+<li>✔ Instant Download</li>
+
+<li>✔ Lifetime Access</li>
+
+</ul>
+
+
+<a href="#" class="price-btn">
+Get Started
+</a>
+
+
+</div>
+
+
+
+
+
+<!-- Premium Plan -->
+
+
+<div class="price-card popular">
+
+
+<span class="badge">
+Most Popular
+</span>
+
+
+<h3>
+Premium
+</h3>
+
+
+<h4>
+₹599
+</h4>
+
+
+<ul>
+
+<li>✔ 30 Digital Templates</li>
+
+<li>✔ Canva Editable Files</li>
+
+<li>✔ Future Updates</li>
+
+<li>✔ Priority Support</li>
+
+</ul>
+
+
+<a href="#" class="price-btn">
+Buy Premium
+</a>
+
+
+</div>
+
+
+
+
+
+
+<!-- Ultimate Plan -->
+
+
+<div class="price-card">
+
+
+<h3>
+Ultimate
+</h3>
+
+
+<h4>
+₹999
+</h4>
+
+
+<ul>
+
+<li>✔ All Planner Collections</li>
+
+<li>✔ Commercial License</li>
+
+<li>✔ Bonus Templates</li>
+
+<li>✔ Lifetime Updates</li>
+
+</ul>
+
+
+<a href="#" class="price-btn">
+Choose Ultimate
+</a>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+<!-- FAQ Section -->
+
+<section class="faq">
+
+
+<h2>
+Frequently Asked Questions
+</h2>
+
+
+<p class="section-text">
+Have questions? We've got answers.
+</p>
+
+
+
+<div class="faq-container">
+
+
+<div class="faq-card">
+
+<h3>
+How will I receive my digital product?
+</h3>
+
+<p>
+After purchase, you will receive an instant download link through email.
+</p>
+
+</div>
+
+
+
+<div class="faq-card">
+
+<h3>
+Can I edit the templates?
+</h3>
+
+<p>
+Yes! Premium templates include editable Canva files so you can customize them easily.
+</p>
+
+</div>
+
+
+
+
+<div class="faq-card">
+
+<h3>
+Do I get lifetime access?
+</h3>
+
+<p>
+Yes. Once purchased, you can access your templates forever.
+</p>
+
+</div>
+
+
+
+
+<div class="faq-card">
+
+<h3>
+Can I use these planners on mobile devices?
+</h3>
+
+<p>
+Yes. Our planners work perfectly on tablets, laptops, and mobile devices.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+<!-- Newsletter Section -->
+
+<section class="newsletter">
+
+
+<div class="newsletter-box">
+
+
+<h2>
+Get Free Planner Templates
+</h2>
+
+
+<p>
+Subscribe and receive productivity tips and free digital resources.
+</p>
+
+
+<div class="subscribe">
+
+
+<input type="email" placeholder="Enter your email">
+
+
+<button>
+Subscribe
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+<!-- Footer -->
+
+<footer id="contact">
+
+
+<div class="footer-container">
+
+
+<div class="footer-brand">
+
+<h3>
+<i class="fa-solid fa-layer-group"></i>
+Planora
+</h3>
+
+
+<p>
+Beautiful digital products designed to organize your life.
+</p>
+
+</div>
+
+
+
+<div class="footer-links">
+
+<h3>
+Quick Links
+</h3>
+
+
+<a href="#home">Home</a>
+
+<a href="#products">Products</a>
+
+<a href="#features">Features</a>
+
+<a href="#">Pricing</a>
+
+
+</div>
+
+
+
+
+<div class="footer-social">
+
+
+<h3>
+Follow Us
+</h3>
+
+
+<div class="social-icons">
+
+<i class="fa-brands fa-instagram"></i>
+
+<i class="fa-brands fa-pinterest"></i>
+
+<i class="fa-brands fa-facebook"></i>
+
+<i class="fa-brands fa-linkedin"></i>
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+<p class="copyright">
+
+© 2026 Planora. All Rights Reserved.
+
+</p>
+
+
+
+</footer>
+
+<script src="https://unpkg.com/scrollreveal"></script>
+
+
+<script>
+
+
+ScrollReveal({
+
+distance:'60px',
+
+duration:1200,
+
+delay:200
+
+});
+
+
+ScrollReveal().reveal(
+'.hero-content,.hero-image',
+{
+origin:'bottom'
+}
+);
+
+
+ScrollReveal().reveal(
+'.product-card,.feature-card',
+{
+origin:'bottom',
+interval:200
+}
+);
+
+
+ScrollReveal().reveal(
+'.testimonial-card,.price-card,.faq-card',
+{
+origin:'bottom',
+interval:200
+}
+);
+
+
+</script>
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>
